@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LSVR Player 360 Demo</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #090b10; color: #f4f6f8; font-family: Arial, sans-serif; }
+    main { width: min(1100px, 100%); margin: 0 auto; padding: 28px; }
+    header { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 18px; }
+    h1 { margin: 0; font-size: 26px; font-weight: 700; }
+    p { margin: 0; color: #aeb6c2; font-size: 14px; }
+    video { display: block; width: 100%; aspect-ratio: 2 / 1; background: #000; }
+    footer { margin-top: 14px; color: #8993a1; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>360° 木星任务</h1>
+      <p>点击播放，再点击播放器全屏按钮</p>
+    </header>
+    <video controls playsinline preload="metadata" poster="">
+      <source src="juno-360.mp4" type="video/mp4">
+      当前浏览器不支持 MP4 视频播放。
+    </video>
+    <footer>影像来源：NASA/JPL-Caltech，公共领域素材。</footer>
+  </main>
+</body>
+</html>
